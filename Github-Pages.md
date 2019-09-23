@@ -4,6 +4,7 @@
 
 相關限制 :
 1. 限制空間1G / 流量100G / 1hr更新10次
+   
    https://help.github.com/en/articles/what-is-github-pages?fbclid=IwAR2SVw6vLi3rF5yHcy0zODjlzV5zQ8fH2bSigNhyGC4XGWyOGaGZcHmLGRY#usage-limits
 
 2. DNS設定問題 : 目前儲存在ptstaiwan下的 , 預設domain都是newmedia.pts.org.tw , 是從MIS申請 , 再申請一個就要重新設定DNS
