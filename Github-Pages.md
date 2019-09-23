@@ -2,7 +2,8 @@
 
 教學 : https://blog.hanklu.tw/post/github-page-custom-domain/ <br/>
 
-備註 :
+備註 : 
+
 0. ptstaiwan.github.io這個Repo的目的是用來更新Github Pages的預設domain , 改為newmedia.pts.org.tw
 
 1. 限制空間1G / 流量100G / 1hr更新10次
