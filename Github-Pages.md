@@ -1,4 +1,4 @@
-用途 : 將靜態網頁上傳至Github , 網站立即上線
+用途 : 將靜態網頁上傳至Github , 網站立即上線<br/>
 教學 : https://blog.hanklu.tw/post/github-page-custom-domain/
 
 1. 限制空間1G / 流量100G / 1hr更新10次
