@@ -1,6 +1,6 @@
 用途 : 將靜態網頁上傳至Github , 網站立即上線<br/>
-教學 : https://blog.hanklu.tw/post/github-page-custom-domain/
-
+教學 : https://blog.hanklu.tw/post/github-page-custom-domain/ <br/>
+相關限制 :
 1. 限制空間1G / 流量100G / 1hr更新10次
    https://help.github.com/en/articles/what-is-github-pages?fbclid=IwAR2SVw6vLi3rF5yHcy0zODjlzV5zQ8fH2bSigNhyGC4XGWyOGaGZcHmLGRY#usage-limits
 
